@@ -1,6 +1,6 @@
 # Arduino Library for 5-Key Analog Keypad
 
-If you need a very cheap keypad for a simple user interface or menu control with Up, Down, Left, Right and Next keys, then an analog keypad will do the job. These are very cheap and are available everywhere.
+If you need a very cheap keypad for a simple user interface or menu control with Up, Down, Left, Right and Next keys, then an analog keypad will do the job.
 
 <img height="300" alt="image" src="images/analog-keypad5.jpg" />
 
