@@ -1,6 +1,6 @@
-# Arduino Library for 5-Key Analog Keypad
+﻿# Arduino Library for 5-Key Analog Keypad
 
-If you need a very cheap keypad for a simple user interface or menu control with Up, Down, Left, Right and Next keys, then an analog keypad will do the job.
+If you need a very cheap keypad for a simple user interface or menu control with Up, Down, Left, Right and Next keys, then an analog keypad will do the job. 
 
 <img height="300" alt="image" src="images/analog-keypad5.jpg" />
 
@@ -13,10 +13,9 @@ This library has some advantages over other libraries:
 
 * Ignores multiple keys pressed at the same time, only one key can be active at a time
 * Configurable repeating keys: hold the key down for a short time then the key repeats at a configurable rate, the default is no keys repeat
-* Easily adapted for different keypad circuits, key voltages, MCU voltages and ADC resolutions
-* Runs on 16 or 32-bit processors
-
-You can also adapt it for keypads with any number of keys.
+* All keys are "debounced"
+* Easily adapted for different keypad circuits, key voltages, number of keys, MCU voltages and ADC resolutions
+* Runs on all microcontrollers that can read an analog input
 
 
 # Typical Circuit
@@ -205,7 +204,6 @@ It also enables the Up and Down keys to repeat, with a slightly longer repeat ke
 ## Joke of the Week
 
 To err is human. To _really screw things up_ requires a computer.
-
 
 
 
